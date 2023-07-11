@@ -1,0 +1,2 @@
+
+The primary textbook is "Computing Skills for Biologists" by Allesina and Wilmes (Princeton Press). Additional readings will include articles from the primary literature as well as web-based materials devoted to specific topics.
