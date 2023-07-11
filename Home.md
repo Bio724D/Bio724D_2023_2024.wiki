@@ -7,6 +7,6 @@ The course has two **required** meeting times each week:
 * Thurs 12:00 - 1:00pm (Brown bag lunch discussion)
 
 
-# Draft Schedule
+# Schedule
 
-See []()
+See the [Draft Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_schedule.md)
