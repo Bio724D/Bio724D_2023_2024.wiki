@@ -1,7 +1,7 @@
 * Dr. Jesse Granger, Department of Biology
 
-    email: [jesse.granger@duke.edu](mailto:jesse.granger@duke.edu)
-    office: BioSci 
+      email: [jesse.granger@duke.edu](mailto:jesse.granger@duke.edu)
+      office: BioSci 
 
 
 
