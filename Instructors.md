@@ -1,6 +1,6 @@
 * Dr. Jesse Granger, Department of Biology
   - email: [jesse.granger@duke.edu](mailto:jesse.granger@duke.edu)
-  - office: BioSci 
+  - office: BioSci 303 (inside BioSci 301)
 
 * Dr. Paul Magwene, Department of Biology
 
