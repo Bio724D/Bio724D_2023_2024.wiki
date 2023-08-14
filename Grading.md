@@ -1,0 +1,13 @@
+## Assignments
+
+* Attendance: Bio 724 includes two weekly components, a formal class session on Monday afternoon and "data lunches"  on Thursdays. Students are expected to attend and participate in every class meeting.  If you will be absent from a class session or data lunch please inform the teaching team via email.
+
+* Data Lunch "exit tickets":  Assessment for the data lunch sessions will include a weekly "exit ticket" assignment, in which you will be asked to write  a short (typically one paragraph) description of a new concept, method, or practical application you learned during the data lunch. Exit ticket assignments are to be turned in via Sakai by 5:00pm each Thursday and will be graded for completion. Students will be allowed to skip one assignment penalty, and 1 point (out of 13) will be deducted for every additional unexcused absence. 
+
+* Problem Sets: A problem set will be posted for every Monday class session.  Problem sets will be due by XXX. Problem sets will be graded for completion, where completion is designated as code that either runs properly, or if the code does not run properly, a written explanation of how you were trying to solve a problem and an explanation of any errors generated. Although discussion with other classmates is encouraged, submitted assignments must represent your own work. Late work will not be accepted.
+
+* Final Group Project: At the end of the semester, students will submit a final group project. Descriptions of the projects which will be posted on Sakai on DATE. These projects will be graded the same way as the homeworks, and are equivalent to two homework assignments. They will be due on DATE/TIME via Sakai.
+
+* Toolbox: At the end of the semester, students will submit a document referred to as their "toolbox." This document will contain notes, tips and tricks they learned over the semester and act as a resource for the future. An example toolbox can be found in the resource folder on Sakai, though students are welcome to format and organize this however they would like. This will be due on DATE/TIME via Sakai and will be graded for completion.
+
+* A Note on Large Language Models and other AI tools: Students are allowed to use large language models (such as chatGPT); however, they must cite their usage (chatGPT assisted) and provide a written explanation of what the code does and how it was checked for correctness.
