@@ -1,7 +1,6 @@
 ## Course information
 
 * [[Instructors]]
-* [[Office Hours]]
 * [[Texts]]
 * [[Grading]]
 * [[Expectations and Policies]]
