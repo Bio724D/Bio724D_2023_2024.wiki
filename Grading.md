@@ -8,6 +8,18 @@
 
 * Final Group Project: At the end of the semester, students will submit a final group project. Descriptions of the projects which will be posted on Sakai on DATE. These projects will be graded the same way as the homeworks, and are equivalent to two homework assignments. They will be due on DATE/TIME via Sakai.
 
-* Toolbox: At the end of the semester, students will submit a document referred to as their "toolbox." This document will contain notes, tips and tricks they learned over the semester and act as a resource for the future. An example toolbox can be found in the resource folder on Sakai, though students are welcome to format and organize this however they would like. This will be due on DATE/TIME via Sakai and will be graded for completion.
+* Learning Notebook: During the course of the semester you will be asked to maintain a document that contains useful notes, tips, code examples, links to online materials, etc that you found to be useful for your learning in addition to the assigned readings.  Notebooks should be formatted in markdown as Quatro documents; besides conforming to this file format you are welcome to organize the however you like.  You will be asked to submit your learning notebook at the end of the semester and notebooks will be shared with other class participants via a git repository.
+
 
 * A Note on Large Language Models and other AI tools: Students are allowed to use large language models (such as chatGPT); however, they must cite their usage (chatGPT assisted) and provide a written explanation of what the code does and how it was checked for correctness.
+
+
+# Grading:
+
+Final grades will be computed as follows:
+
+* Data Lunch exit tickets: 25% 
+* Learning notebook: 5% 
+* Problem sets and final project: 70%
+
+
