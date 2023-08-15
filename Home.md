@@ -11,7 +11,7 @@
 
 The course has two **required** meeting times each week:
 
-* Monday 3:05pm - 5:05pm in FFSC 2237 -- Lecture
+* Monday 3:05pm - 5:05pm in FFSC 2237 -- Lecture and hands-on
 * Thurs 12:00 - 1:00pm in BioSci 248 ("Cogitron") -- Brown bag lunch discussion
 
 
