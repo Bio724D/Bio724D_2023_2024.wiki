@@ -4,6 +4,7 @@
 * [[Texts]]
 * [[Grading]]
 * [[Expectations and Policies]]
+* [[Getting Help]]
 
 
 ## Weekly Meeting Times
