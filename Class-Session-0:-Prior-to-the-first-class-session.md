@@ -12,11 +12,7 @@
 
 2. Read "Chapter 01: Getting started with R and RStudio" in [An Introduction to R](https://intro2r.com/chap1.html)
 
-3. Watch these the following videos by Barton Poulson hosted on Linked-In Learning (note: you will need your Duke NetID to get access to these materials):
-
-  * https://www.linkedin.com/learning/learning-r-18748884/r-for-data-science
-
-  * Sections:
+3. Watch these the following videos by Barton Poulson [R for Data Science](https://www.linkedin.com/learning/learning-r-18748884/r-for-data-science) video series hosted on Linked-In Learning (note: you will need your Duke NetID to get access to these materials):
 
     * 1. What is R
     * 2. Getting Started -- focus on the first 4 sections.
