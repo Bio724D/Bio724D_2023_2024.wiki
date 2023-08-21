@@ -10,5 +10,15 @@
     
     - As of August 2023 the latest version of **R is 4.3.1**, and the latest version of **RStudio is 2023.06.1+524** .  If you have an older version of R on your computer make sure to update to these most recent versions.
 
+2. Read "Chapter 01: Getting started with R and RStudio" in [An Introduction to R](https://intro2r.com/chap1.html)
+
+3. Watch these the following videos by Barton Poulson hosted on Linked-In Learning (note: you will need your Duke NetID to get access to these materials):
+
+  * https://www.linkedin.com/learning/learning-r-18748884/r-for-data-science
+
+  * Sections:
+
+    * 1. What is R
+    * 2. Getting Started -- focus on the first 4 sections.
 
 
