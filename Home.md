@@ -22,4 +22,4 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 ## Class session materials
 
 
-* [Class Session 0: Prior to the first class session]
+* [[Class Session 0: Prior to the first class session]]
