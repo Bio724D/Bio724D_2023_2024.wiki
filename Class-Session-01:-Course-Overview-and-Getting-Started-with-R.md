@@ -7,7 +7,7 @@
 
 ## Slides
 
-* [Class Orientation and Introduction to R]()
+* [Class Orientation and Introduction to R Slides]()
 
 ## Data used in class
 
