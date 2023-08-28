@@ -7,6 +7,11 @@
 
 ## Slides
 
+* [Class Orientation and Introduction to R]()
+
+## Data used in class
+
+* [nytimes-covid-data-us-states_2022-02.csv](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/nytimes-covid-data-us-states_2022-02.csv) 
 
 ## Reading and video assignments
 
@@ -22,5 +27,9 @@
 * Computing Skills for Biologists, section 8.8 (Data Structures)
 
 
+
+
 ## Problem set
+
+* [Problem Set 01](https://bio724d.github.io/Bio724D_2023_2024/rmarkdown_numoperators_usinghelp.html) -- due September 10 (submit via Sakai)
 
