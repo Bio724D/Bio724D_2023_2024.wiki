@@ -5,9 +5,13 @@
 * Getting started with R, RStudio, and Markdown
 
 
-## Slides
+## Slides and other materials
 
 * [Class Orientation and Introduction to R](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/01_Intro.pdf)
+
+* [[Notes on file systems]]
+
+* [[Recommendations for file naming schemes]]
 
 ## Data used in class
 
