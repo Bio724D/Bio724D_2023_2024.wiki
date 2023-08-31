@@ -36,4 +36,7 @@
 ## Problem set
 
 * [Problem Set 01](https://bio724d.github.io/Bio724D_2023_2024/rmarkdown_numoperators_usinghelp.html) -- due September 10 (submit via Sakai)
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/templates/ProblemSet_template.qmd).
+
+
 
