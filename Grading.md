@@ -10,6 +10,8 @@
 
 * Learning Notebook:  During the course of the semester you will be asked to maintain a document that contains useful notes, tips, code snippets, links to online materials, etc. that you found to be useful for your learning in addition to the assigned readings. Notebooks should be formatted in markdown as Quarto documents; besides conforming to this file format you are welcome to organize the however you like. You will be asked to submit your learning notebook at the end of the semester and notebooks will be shared with other class participants via a git repository.
 
+   * See the [Example_LearningNotebook.qmd](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/templates/Example_LearningNotebook.qmd) and the [rendered HTML](https://bio724d.github.io/Bio724D_2023_2024/Example_LearningNotebook.html) that it produces.
+
 * A note on using AI tools and external forums: Students are allowed to use AI resources, including large language models such as chatGPT, as well as consulting external forums to solve coding problems. In such cases, you must cite this (e.g., chatGPT assisted, StackOverflow assisted), and provide a written explanation of what the code does and how it was checked for correctness.
 
 
