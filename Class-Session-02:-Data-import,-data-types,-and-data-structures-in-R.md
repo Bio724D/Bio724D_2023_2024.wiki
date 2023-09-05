@@ -1,5 +1,8 @@
 ## Learning goals
 
+* Importing data and installing packages
+* Data types and data structures
+* Indexing data structures
 
 ## Slides and other materials
 
