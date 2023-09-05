@@ -9,6 +9,9 @@
 
 ## Reading and video assignments
 
+* R for Data Science, chap 3.1 - 3.3
+* Computing Skills for Biologists, chap 8.7-8.9
+* Video about importing data: [here](https://www.youtube.com/watch?v=BKDkj7I4L-Y)
 
 ## Problem set
 
