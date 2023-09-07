@@ -18,9 +18,9 @@
 * Computing Skills for Biologists, chap 8.7-8.9
 * Video about importing data: [here](https://www.youtube.com/watch?v=BKDkj7I4L-Y)
 
-### Looking ahead to next week
+#### Looking ahead to next week
 
-*
+* [Tidyverse Skills for Data Scientists](https://jhudatascience.org/tidyversecourse/), chap 3.1-3.4
 
 ## Problem set
 
