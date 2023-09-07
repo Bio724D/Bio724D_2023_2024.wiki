@@ -12,9 +12,15 @@
 
 ## Reading and video assignments
 
+# Covering material in the problem set
+
 * R for Data Science, chap 3.1 - 3.3
 * Computing Skills for Biologists, chap 8.7-8.9
 * Video about importing data: [here](https://www.youtube.com/watch?v=BKDkj7I4L-Y)
+
+# Looking ahead to next week
+
+*
 
 ## Problem set
 
