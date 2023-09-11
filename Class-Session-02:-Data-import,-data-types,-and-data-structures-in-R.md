@@ -31,6 +31,6 @@
 
 ## Problem set
 
-* [Problem Set 02]
+* [Problem Set 02](https://bio724d.github.io/Bio724D_2023_2024/problem_set_02.html)
    * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/templates/ProblemSet_template.qmd).
 
