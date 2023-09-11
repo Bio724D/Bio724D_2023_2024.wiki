@@ -6,7 +6,7 @@
 
 ## Slides and other materials
 
-* [Slides]()
+* [Slides](https://github.com/Bio724D/Bio724D_2023_2024/blob/8ecf487b1f530dcf7ed949c7068bbb11f62936b8/slides/03_datatypes.pdf)
 
 
 ## Data used in class
