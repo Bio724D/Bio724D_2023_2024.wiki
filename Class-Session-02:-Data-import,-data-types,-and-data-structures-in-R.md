@@ -6,8 +6,15 @@
 
 ## Slides and other materials
 
+* [Slides]()
+
 
 ## Data used in class
+
+* [class_morphological_measurements_2023.csv](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/class_morphological_measurements_2023.csv)
+* ["Cognitive Bird Data.txt"](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/Cognitive%20Bird%20Data.txt)
+* ["Cognitive Bird Data.csv"](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/Cognitive%20Bird%20Data.csv)
+* ["Cognitive Bird Data.xlsx"](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/Cognitive%20Bird%20Data.xlsx)
 
 
 ## Reading and video assignments
