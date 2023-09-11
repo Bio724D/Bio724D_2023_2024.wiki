@@ -28,3 +28,4 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 * [[Class Session 0: Prior to the first class session]]
 * [[Class Session 01: Course Overview and Getting Started with R]]
 * [[Class Session 02: Data import, data types, and data structures in R]]
+* [[Class Session 03: Introduction to the Tidyverse]]
