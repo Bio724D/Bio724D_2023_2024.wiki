@@ -5,7 +5,7 @@
 
 #### Minimum required reading before class
 
-* [Tidyverse Skills for Data Scientists](https://jhudatascience.org/tidyversecourse/), chap 3.1-3.5
+* [Tidyverse Skills for Data Scientists](https://jhudatascience.org/tidyversecourse/), chap 1.2-1.3, and 3.1-3.5
 
 #### Additional required reading
 
