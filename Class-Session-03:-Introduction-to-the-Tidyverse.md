@@ -1,3 +1,20 @@
+## Learning goals
+
+* Using `dplyr` for manipulating, restructuring, filtering, grouping, and summarizing
+
+## Slides and other materials
+
+* [Slides: Getting started with dplyr](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/04_dplyr.pdf)
+
+
+## Data used in class
+
+* [class_morphological_measurements_2023.csv](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/class_morphological_measurements_2023.csv)
+* Yeast Colony Morphology Genetics
+  * Dryad link: https://datadryad.org/stash/dataset/doi:10.5061/dryad.mn71g
+  * [seg_strain_table.csv](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/seg_strain_table.csv)
+
+
 
 
 ## Readings
