@@ -4,7 +4,7 @@
 
 ## Slides and other materials
 
-* [Slides: Getting started with dplyr](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/04_dplyr.pdf)
+* [Slides: Getting started with the Tidyverse](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/03_tidyverse_intro.pdf)
 
 
 ## Data used in class
