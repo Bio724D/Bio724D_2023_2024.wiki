@@ -6,7 +6,7 @@
 
 ## Slides and other materials
 
-* [Slides: Data import, types, and data structures in R](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/03_datatypes.pdf)
+* [Slides: Data import, types, and data structures in R](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/02_datatypes.pdf)
 
 
 ## Data used in class
