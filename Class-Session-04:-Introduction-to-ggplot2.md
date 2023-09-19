@@ -22,6 +22,12 @@
 * Tidyverse Skills for Data Scientists, [sections 4.1-4.4](https://jhudatascience.org/tidyversecourse/dataviz.html)
 * Bio 723 Workbook, Chap 6, [Introduction to ggplot2](https://bio723-class.github.io/Bio723-book/introduction-to-ggplot2.html)
 
+#### Having completed the minimum required reading, you should be able to:
+
+* What kind of plot types are appropriate for different kinds of data
+* The basics of designing good plots
+* Use ggplot2 to create basic plots of several types 
+
 #### Additional required reading
 
 * 
