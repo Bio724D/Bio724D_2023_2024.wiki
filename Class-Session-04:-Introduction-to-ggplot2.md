@@ -1,0 +1,30 @@
+## Learning goals
+
+* 
+
+## Slides and other materials
+
+* [Slides: Getting started with ggplot2]()
+
+
+## Data used in class
+
+* 
+
+
+
+
+## Readings
+
+
+#### Minimum required reading before class
+
+* 
+
+#### Additional required reading
+
+* 
+## Problem Set
+
+* [Problem Set 04](), due 01 October 2023
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/templates/ProblemSet_template.qmd).
