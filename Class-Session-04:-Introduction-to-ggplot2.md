@@ -19,7 +19,7 @@
 
 #### Minimum required reading before class
 
-* Magwene, Bio 723 Workbook, [Introduction to ggplot2](https://bio723-class.github.io/Bio723-book/introduction-to-ggplot2.html)
+* Magwene, Bio 723 Workbook, Chap 6, [Introduction to ggplot2](https://bio723-class.github.io/Bio723-book/introduction-to-ggplot2.html)
 
 #### Additional required reading
 
