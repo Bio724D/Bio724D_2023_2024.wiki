@@ -24,7 +24,7 @@
 
 #### Having completed the minimum required reading, you should understand:
 
-* What kind of plot types are appropriate for different kinds of data
+* What plot types are appropriate for different kinds of data
 * The basics of designing good plots
 * How to use ggplot2 to create basic plots of several types 
 
