@@ -31,7 +31,10 @@
 
 #### Additional required reading
 
-* 
+* Tidyverse Skills for Data Scientists, [sections 4.5-4.10](https://jhudatascience.org/tidyversecourse/dataviz.html)
+* Explore the [ggplot cheat sheet](https://www.maths.usyd.edu.au/u/UG/SM/STAT3022/r/current/Misc/data-visualization-2.1.pdf) and [the Data to Viz](https://www.data-to-viz.com/) website
+
+
 ## Problem Set
 
 * [Problem Set 04](), due 01 October 2023
