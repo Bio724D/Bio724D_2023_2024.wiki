@@ -1,6 +1,7 @@
 ## Learning goals
 
-* 
+* Using `ggplot2` to make figures and explore your data
+* Understanding the basics of proper figure design
 
 ## Slides and other materials
 
