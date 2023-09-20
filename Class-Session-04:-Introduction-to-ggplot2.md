@@ -33,6 +33,9 @@
 
 * Tidyverse Skills for Data Scientists, [sections 4.5-4.10](https://jhudatascience.org/tidyversecourse/dataviz.html)
 * Explore the [ggplot cheat sheet](https://www.maths.usyd.edu.au/u/UG/SM/STAT3022/r/current/Misc/data-visualization-2.1.pdf) and [the Data to Viz](https://www.data-to-viz.com/) website
+* Additional OPTIONAL reading if you are looking for more information on using ggplot:
+**[Intro to R Chapter 5](https://intro2r.com/graphics_r.html)
+**["Grammar of Graphics" video by UC Boulder](https://www.youtube.com/watch?v=RCaFBJWXfZc)
 
 
 ## Problem Set
