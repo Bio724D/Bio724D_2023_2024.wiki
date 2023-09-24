@@ -8,9 +8,12 @@
 * [Slides: Getting started with ggplot2]()
 
 
-## Data used in class
+## Data and packages used in class
 
-* 
+* palmerpenguins -- a useful example data set. https://allisonhorst.github.io/palmerpenguins/
+
+* patchwork -- a library for arranging subplots. https://patchwork.data-imaginist.com/
+
 
 
 
