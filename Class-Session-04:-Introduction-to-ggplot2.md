@@ -5,7 +5,7 @@
 
 ## Slides and other materials
 
-* [Slides: Getting started with ggplot2]()
+* [Slides: Getting started with ggplot2](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/04_plots.pdf)
 * [In-class exercises](https://bio724d.github.io/Bio724D_2023_2024/ggplot-in-class.html)
 
 
