@@ -28,7 +28,14 @@
 
 #### Having completed the minimum required reading, you should understand:
 
-*
+* The difference between wide and long data formats and what it means to "pivot"  
+
+* The concept of joining data between data frames
+
+* How to work with different data types, especially strings and factors
+
+* Review: data types; indexing; filtering and sorting
+
 
 #### Additional required reading
 
