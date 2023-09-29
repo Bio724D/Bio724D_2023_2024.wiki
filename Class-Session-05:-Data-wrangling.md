@@ -32,7 +32,7 @@
 
 * The concept of joining data between data frames
 
-* How to work with different data types, especially strings and factors
+* How to work with different data types, especially strings, factors and date-times
 
 * Review: data types; indexing; filtering and sorting
 
