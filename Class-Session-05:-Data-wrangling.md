@@ -23,7 +23,7 @@
 
 #### Minimum required reading before class
 
-* Tidyverse Skills for Data Scientists, [sections 3.3 -- 3.7](https://jhudatascience.org/tidyversecourse/dataviz.html)
+* Tidyverse Skills for Data Scientists, [sections 3.3 -- 3.6](https://jhudatascience.org/tidyversecourse/dataviz.html)
 
 
 #### Having completed the minimum required reading, you should understand:
