@@ -14,7 +14,6 @@
 
 * Yeast Colony Morphology
   * [seg_strain_table.csv](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/seg_strain_table.csv)
-
 * Simulated Whale Data (similar to Jesse's real whale data)
   * [Gray_Whale_Strandings_For_Class_MODIFIED.csv](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/Gray_Whale_Strandings_For_Class_MODIFIED.csv)
   * [RF_Data_for_Class.csv](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/RF_Data_for_Class.csv)
