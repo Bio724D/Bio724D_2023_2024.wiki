@@ -1,7 +1,8 @@
 ## Learning goals
 
-* 
-* 
+* Understand what R factors are and why they're useful
+* Learn how to restructure data using pivoting
+* Learn about data structures appropriate for working with dates and times
 
 ## Slides and other materials
 
@@ -27,11 +28,8 @@
 #### Having completed the minimum required reading, you should understand:
 
 * The difference between wide and long data formats and what it means to "pivot"  
-
 * The concept of joining data between data frames
-
 * How to work with different data types, especially factors and date-times
-
 * Review: data types; indexing; filtering and sorting
 
 
