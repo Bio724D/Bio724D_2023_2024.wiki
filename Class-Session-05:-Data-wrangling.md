@@ -7,7 +7,7 @@
 ## Slides and other materials
 
 * [Slides: Data wrangling]()
-* [In-class exercises]()
+* [In class: Factoring and Pivoting](https://bio724d.github.io/Bio724D_2023_2024/html_factors_pivoting.html)
 
 
 ## Data and packages used in class
