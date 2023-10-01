@@ -35,9 +35,10 @@
 * Review: data types; indexing; filtering and sorting
 
 
-#### Additional required reading
+#### Additional readings
 
-* 
+* [R for Data Science 2e, Factors](https://r4ds.hadley.nz/factors)
+* [R for Data Science 2e, Dates and Times](https://r4ds.hadley.nz/datetimes)
 
 ## Problem Set
 
