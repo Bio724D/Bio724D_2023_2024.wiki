@@ -16,7 +16,11 @@
 
 #### Having completed the minimum required reading, you should understand:
 
-* 
+* How to construct a function
+
+* Incorporating `if` and `if/else` statements
+
+* Constructing `for` loops
 
 
 #### Additional readings
