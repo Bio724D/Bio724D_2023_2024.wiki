@@ -18,9 +18,9 @@
 
 * How to construct a function
 
-* Incorporating `if` and `if/else` statements
+* How to use `if` and `if/else` statements
 
-* Constructing `for` loops
+* How to construct `for` loops
 
 
 #### Additional readings
