@@ -8,7 +8,7 @@
 
 * [Slides: Data wrangling](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/05_moreTidyness.pdf)
 * [In class: Factoring and Pivoting](https://bio724d.github.io/Bio724D_2023_2024/factors_pivoting.html)
-* [In class: Code to make Stranding Figure] (https://bio724d.github.io/Bio724D_2023_2024/Class-05.html)
+* [In class: Code to make Stranding Figure](https://bio724d.github.io/Bio724D_2023_2024/Class-05.html)
 
 
 ## Data and packages used in class
