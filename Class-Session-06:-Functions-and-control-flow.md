@@ -1,5 +1,14 @@
 ## Learning goals
 
+* Become comfortable with writing your own functions
+
+* Understand how to control execution through if/else and loop structures
+
+* Gain an appreciation for code validation 
+
+* Improve your ability to interpret error messages and trouble-shoot code
+
+
 ## Slides and other materials
 
 * [Slides: Functions and control flow]()
