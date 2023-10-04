@@ -35,6 +35,7 @@
 #### Additional readings
 
 * [R for Data Science 2e, Functions](https://r4ds.hadley.nz/functions)
+* [5.2.3 through 5.3.4 from Paul's Chapter on Functions and flow control. If you are looking for more information on for-loops and if-else statements, you may also want to read 5.1 and 5.2.1-5.2.2](https://bio723-class.github.io/Bio723-book/functions-and-control-flow-statements.html#break-statement)
 
 ## Problem Set
 
