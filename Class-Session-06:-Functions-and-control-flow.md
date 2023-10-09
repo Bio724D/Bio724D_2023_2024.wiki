@@ -13,6 +13,7 @@
 
 * [Slides: Functions and control flow](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/06_flow.pdf)
 * [Class 06: In class exercises](https://bio724d.github.io/Bio724D_2023_2024/functions-controlflow-in-class.html)
+* [Class 06: Answers to if-else and for loop in-class exercises](https://bio724d.github.io/Bio724D_2023_2024/Answers-for-in-class-exercises-06.html)
 
 
 ## Data and packages used in class
