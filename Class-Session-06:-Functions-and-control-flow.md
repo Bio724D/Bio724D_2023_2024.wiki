@@ -11,7 +11,7 @@
 
 ## Slides and other materials
 
-* [Slides: Functions and control flow]()
+* [Slides: Functions and control flow](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/06_flow.pdf)
 * [Class 06: In class exercises](https://bio724d.github.io/Bio724D_2023_2024/functions-controlflow-in-class.html)
 
 
