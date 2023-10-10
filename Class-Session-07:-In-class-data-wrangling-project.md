@@ -12,8 +12,13 @@
 
 * [Ch 3.7 from Tidyverse Skills for Data Scientists](https://jhudatascience.org/tidyversecourse/wrangle-data.html#working-with-strings)
 * [Ch 15.1-15.4 from R for Data Scientists V2](https://r4ds.hadley.nz/strings)
+* All Exercises from the above readings
 
-#### Additional readings
+#### Having completed the minimum required reading, you should understand:
+
+* String manipulations using StringR
+* Simple Splitting using the separate_longer and separate_wider functions
+
 
 
 ## Problem Set
