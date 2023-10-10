@@ -11,7 +11,7 @@
 #### Minimum required reading before class
 
 * [Ch 3.7 from Tidyverse Skills for Data Scientists](https://jhudatascience.org/tidyversecourse/wrangle-data.html#working-with-strings)
-*[Ch 15.1-15.4 from R for Data Scientists V2](https://r4ds.hadley.nz/strings)
+* [Ch 15.1-15.4 from R for Data Scientists V2](https://r4ds.hadley.nz/strings)
 
 #### Additional readings
 
