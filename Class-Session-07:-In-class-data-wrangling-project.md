@@ -1,5 +1,8 @@
 ## Learning goals
 
+* Understand string manipulations and string splitting
+
+* Integrating and reinforcing skills we've learned so far
 
 ## Data and packages used in class
 
