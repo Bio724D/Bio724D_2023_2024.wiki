@@ -41,5 +41,5 @@
 
 ## Problem Set
 
-* [Problem Set 06](https://bio724d.github.io/Bio724D_2023_2024/problem_set_06.html), due 15 October 2023
+* [Problem Set 06](https://bio724d.github.io/Bio724D_2023_2024/problem_set_06.html), due 22 October 2023
    * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/templates/ProblemSet_template.qmd).
