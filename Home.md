@@ -32,3 +32,4 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 * [[Class Session 04: Introduction to ggplot2]]
 * [[Class Session 05: Data wrangling]]
 * [[Class Session 06: Functions and control flow]]
+* [[Class Session 07: In class data wrangling project]]
