@@ -11,9 +11,7 @@
 
 #### Minimum required reading before class
 
-* CSB: chapter 1.1-1.5
-
-* [AT&T Archives: The UNIX Operating System](https://youtu.be/tc4ROCJYbm0?si=ptnTfZyF10lpZR_H)
+* 
 
 #### Having completed the minimum required reading, you should understand:
 
@@ -23,7 +21,11 @@
 
 * How to copy, rename, and delete files and directories
 
+#### Additional readings (helpful for the problem set):
 
+* CSB: chapter 1.1-1.5
+
+* [AT&T Archives: The UNIX Operating System](https://youtu.be/tc4ROCJYbm0?si=ptnTfZyF10lpZR_H)
 
 ## Problem Set
 
