@@ -23,5 +23,5 @@
 
 ## Problem Set
 
-* [Problem Set 07](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/docs/In-Class-Problem-Set-07.html), due 29 October 2023
+* [Problem Set 07](https://bio724d.github.io/Bio724D_2023_2024/In-Class-Problem-Set-07.html), due 29 October 2023
    * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/templates/ProblemSet_template.qmd).
