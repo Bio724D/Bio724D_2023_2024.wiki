@@ -1,12 +1,11 @@
-## Learning goals
+## Learning goals:
 
-* Understand the utility of Unix for data science
+* Become familiar with navigating the unix file system from the command line
 
-* How to navigate the unix file system from the command line
+* Become familiar with reading the contents of a directory
 
-* How to read the contents of a directory
+* Become familiar with copying, renaming, and deleting files and directories
 
-* How to copy, rename, and delete files and directories
 
 ## Data and packages used in class
 
