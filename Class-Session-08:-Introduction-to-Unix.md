@@ -13,7 +13,7 @@
 
 * CSB: chapter 1.1-1.5
 
-* 
+* [AT&T Archives: The UNIX Operating System](https://youtu.be/tc4ROCJYbm0?si=ptnTfZyF10lpZR_H)
 
 #### Having completed the minimum required reading, you should understand:
 
