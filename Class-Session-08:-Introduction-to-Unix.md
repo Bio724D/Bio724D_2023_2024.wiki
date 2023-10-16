@@ -2,8 +2,11 @@
 
 * Understand the utility of Unix for data science
 
-* Become familiar with how to interact with the computer through the command line
+* How to navigate the unix file system from the command line
 
+* How to read the contents of a directory
+
+* How to copy, rename, and delete files and directories
 
 ## Data and packages used in class
 
@@ -15,11 +18,8 @@
 
 #### Having completed the minimum required reading, you should understand:
 
-* How to navigate the unix file system from the command line
+* How to set up a virtual machine running unix
 
-* How to read the contents of a directory
-
-* How to copy, rename, and delete files and directories
 
 #### Additional readings (helpful for the problem set):
 
