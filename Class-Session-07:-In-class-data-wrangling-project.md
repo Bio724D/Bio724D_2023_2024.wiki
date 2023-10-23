@@ -10,8 +10,10 @@
 
 ## Data
 
-* ["Bird Cognition Data for Class.csv"](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/Bird Cognition Data for Class.csv)
-* ["Site Contamination Key.csv"](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/Site Contamination Key.csv)
+* ["Bird Cognition Data for Class.csv"]("https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/Bird Cognition Data for Class.csv")
+* ["Site Contamination Key.csv"]("https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/Site Contamination Key.csv")
+
+
 
 ## Readings
 
