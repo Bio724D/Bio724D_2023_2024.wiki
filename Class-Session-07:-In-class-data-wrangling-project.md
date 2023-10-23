@@ -11,7 +11,7 @@
 ## Data
 
 * [Bird Cognition Data for Class.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/Bird%20Cognition%20Data%20for%20Class.csv)
-* [Site Contamination Key.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/Site%20Contamination%20key.csv)
+* [Site contamination key.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/Site%20contamination%20key.csv)
 
 
 
