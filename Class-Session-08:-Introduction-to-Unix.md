@@ -13,11 +13,13 @@
 
 #### Minimum required reading before class
 
-* 
+* [Duke Linux VMs: Getting Started](https://bio724d.github.io/Bio724D_2023_2024/duke-vm-tutorial.html)
 
 #### Having completed the minimum required reading, you should understand:
 
-* How to set up a virtual machine running unix
+* How to set up a virtual machine running Linux
+* Know how to login to your virtual machine using SSH
+* Know how to connect to your virtual machine using the Cyberduck SFTP client
 
 
 #### Additional readings and viewing (helpful for the problem set):
