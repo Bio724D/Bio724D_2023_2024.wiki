@@ -26,7 +26,7 @@
 
 * CSB: chapter 1.1-1.5
 
-* [AT&T Archives: The UNIX Operating System](https://youtu.be/tc4ROCJYbm0?si=ptnTfZyF10lpZR_H)
+* [AT&T Archives: The UNIX Operating System](https://youtu.be/tc4ROCJYbm0?si=ptnTfZyF10lpZR_H) (Video)
 
 * [Software Carpentry introduction to Unix, episodes 1 and 2](https://swcarpentry.github.io/shell-novice/)
 
