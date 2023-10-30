@@ -11,7 +11,7 @@
 
 * [Unix: Getting Started](https://bio724d.github.io/Bio724D_2023_2024/unix_getting_started.html)
 
-   * [example_directory.zip](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/example_directory.zip)
+   * [example_directory.zip](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/example_directory.tar.gz)
 
 ## Readings
 
