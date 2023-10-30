@@ -7,7 +7,9 @@
 * Become familiar with copying, renaming, and deleting files and directories
 
 
-## Data and packages used in class
+## Slides and Notes
+
+* [Unix: Getting Started](https://bio724d.github.io/Bio724D_2023_2024/unix_getting_started.html)
 
 ## Readings
 
