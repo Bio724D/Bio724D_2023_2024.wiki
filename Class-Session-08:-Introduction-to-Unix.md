@@ -13,6 +13,9 @@
 
    * [example_directory.tar.gz](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/example_directory.tar.gz)
 
+* [Unix: Sending files around](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/08_moving_files.pdf)
+
+
 ## Readings
 
 #### Minimum required reading before class
