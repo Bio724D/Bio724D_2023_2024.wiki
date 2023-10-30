@@ -17,6 +17,12 @@
 
 * [Unix: Sending files around](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/08_moving_files.pdf)
 
+   * To install `unzip` type (enter your NetID password when prompted):
+
+```
+sudo apt install unzip
+```
+
 
 ## Readings
 
