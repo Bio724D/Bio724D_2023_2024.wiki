@@ -12,7 +12,7 @@
 Only partial 
 
 * Part 2
-* [Part 3](https://duke.zoom.us/rec/share/uOjHMDZ8-gFNY4gCcwkduoGKYJas3nAlbMMzaporpSiEq91uOKvfRIx4hCeFJUBS.BcXq8YncfrpGvMVu__;!!OToaGQ!qXhx2gJ58eLZ2ORRfxd13Wa56lMfvMoWasxw4Wknq0bzLFZ5AN34-2gW4gU-sHRUCBCrp-VgkcdQsPEY$)
+* [Part 3](https://duke.zoom.us/rec/share/uOjHMDZ8-gFNY4gCcwkduoGKYJas3nAlbMMzaporpSiEq91uOKvfRIx4hCeFJUBS.BcXq8YncfrpGvMVu)
 
 
 ## Slides and Notes
