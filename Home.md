@@ -34,3 +34,4 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 * [[Class Session 06: Functions and control flow]]
 * [[Class Session 07: In class data wrangling project]]
 * [[Class Session 08: Introduction to Unix]]
+* [[Class Session 09: Working with files and text in Unix]]
