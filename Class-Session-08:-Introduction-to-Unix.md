@@ -9,9 +9,9 @@
 
 ## Lecture recording
 
-Only partial 
+Only 2 of the 3 parts were recorded:
 
-* Part 2
+* [Part 2](https://drive.google.com/file/d/1oOScM4d4J0lmbIAcfJ_Btgcfh7Bt6dmn/view)
 * [Part 3](https://duke.zoom.us/rec/share/uOjHMDZ8-gFNY4gCcwkduoGKYJas3nAlbMMzaporpSiEq91uOKvfRIx4hCeFJUBS.BcXq8YncfrpGvMVu)
 
 
