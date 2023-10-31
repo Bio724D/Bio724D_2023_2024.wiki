@@ -11,7 +11,7 @@
 
 #### Minimum required reading before class
 
-* Introduction to the Unix shell by Software Carpentry: https://swcarpentry.github.io/shell-novice/, “Episodes” 3 and 4
+* Introduction to the Unix shell by Software Carpentry: https://swcarpentry.github.io/shell-novice/, "Episodes" 3 and 4
 * Computing Skills for Biologists: 1.6-1.10
 
 
