@@ -27,6 +27,7 @@
 
 * Different Types of Switches and the history: http://catb.org/esr/writings/taoup/html/ch10s05.html
 * [Unix Core Utilities cheat sheet](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-filesystems-terminals-unix/unix-coreutils.md)
+* This website helps you parse lines of code. Give it a try. [expansionshell.com](https://explainshell.com/)
 
 
 
