@@ -7,6 +7,14 @@
 * Become familiar with copying, renaming, and deleting files and directories
 
 
+## Lecture recording
+
+Only partial 
+
+* Part 2
+* [Part 3](https://duke.zoom.us/rec/share/uOjHMDZ8-gFNY4gCcwkduoGKYJas3nAlbMMzaporpSiEq91uOKvfRIx4hCeFJUBS.BcXq8YncfrpGvMVu__;!!OToaGQ!qXhx2gJ58eLZ2ORRfxd13Wa56lMfvMoWasxw4Wknq0bzLFZ5AN34-2gW4gU-sHRUCBCrp-VgkcdQsPEY$)
+
+
 ## Slides and Notes
 
 * [Unix: Getting Started](https://bio724d.github.io/Bio724D_2023_2024/unix_getting_started.html)
