@@ -18,6 +18,9 @@
 
 #### Having completed the minimum required reading, you should understand:
 
+* How to extract columns or lines from tabular data files
+* How to sort and count occurrences of strings
+* How to use pipes and redirection
 
 
 #### Additional readings and viewing (helpful for the problem set):
