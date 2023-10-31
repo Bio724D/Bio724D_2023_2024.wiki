@@ -11,6 +11,8 @@
 
 #### Minimum required reading before class
 
+* Introduction to the Unix shell by Software Carpentry: https://swcarpentry.github.io/shell-novice/, “Episodes” 3 and 4
+* Computing Skills for Biologists: 1.6-1.10
 
 
 #### Having completed the minimum required reading, you should understand:
@@ -18,6 +20,10 @@
 
 
 #### Additional readings and viewing (helpful for the problem set):
+
+* Different Types of Switches and the history: http://catb.org/esr/writings/taoup/html/ch10s05.html
+* [Unix Core Utilities cheat sheet](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-filesystems-terminals-unix/unix-coreutils.md)
+
 
 
 
