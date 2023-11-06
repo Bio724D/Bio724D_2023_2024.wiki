@@ -7,6 +7,10 @@
 ## Slides and Notes
 
 
+## Data
+
+* [saccharomyces_cerevisiae_R64-4-1_20230830_trimmed.gff.gz](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/saccharomyces_cerevisiae_R64-4-1_20230830_trimmed.gff.gz)
+
 ## Readings
 
 #### Minimum required reading before class
