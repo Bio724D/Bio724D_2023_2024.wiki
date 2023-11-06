@@ -38,5 +38,5 @@
 
 ## Problem Set
 
-* [Problem Set 09](https://bio724d.github.io/Bio724D_2023_2024/problem_set_09.html), due 12 November 2023
+* [Problem Set 09](https://bio724d.github.io/Bio724D_2023_2024/Problem%20Set%2009.html), due 12 November 2023
    * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/templates/ProblemSet_template.qmd).
