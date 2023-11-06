@@ -6,6 +6,7 @@
 
 ## Slides and Notes
 
+* [Unix: Overview](https://bio724d.github.io/Bio724D_2023_2024/slides/slides_unix_philosophy/slides-unix-philosophy.pdf)
 
 ## Data
 
