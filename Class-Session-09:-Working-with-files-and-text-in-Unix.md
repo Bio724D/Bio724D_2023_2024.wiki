@@ -11,6 +11,9 @@
 ## Data
 
 * [saccharomyces_cerevisiae_R64-4-1_20230830_trimmed.gff.gz](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/saccharomyces_cerevisiae_R64-4-1_20230830_trimmed.gff.gz)
+   * Download this file to your VM using `wget` and then unzip it with `gunzip saccharomyces_cerevisiae_R64-4-1_20230830_trimmed.gff.gz`
+   * You might want to create a "soft-link" with a shorter name like so `ln -s saccharomyces_cerevisiae_R64-4-1_20230830_trimmed.gff ~/yeast.gff`
+
 * [Data for Problem set 09](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/Data%20for%20HW.txt)
 
 ## Readings
