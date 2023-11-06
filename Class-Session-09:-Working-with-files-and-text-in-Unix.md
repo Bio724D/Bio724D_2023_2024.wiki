@@ -6,7 +6,7 @@
 
 ## Slides and Notes
 
-* [Unix: Overview](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/09_text_in_UX.pdf)
+* [Unix: Philosophy and working with text](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/09_text_in_UX.pdf)
 
 ## Data
 
