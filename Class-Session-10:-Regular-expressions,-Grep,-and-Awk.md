@@ -26,7 +26,12 @@
 
 
 #### Having completed the minimum required reading, you should understand:
-*
+
+* What a regular expression is.
+
+* How to use regular expression in grep to search files and filesystem for matching patterns
+
+* How to use Awk and regular expression to carry out basic manipulations of tabular data in the Unix environment.
 
 #### Additional readings and viewing (helpful for the problem set):
 
