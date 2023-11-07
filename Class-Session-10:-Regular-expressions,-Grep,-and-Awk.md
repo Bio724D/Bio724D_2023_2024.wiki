@@ -15,7 +15,13 @@
 
 #### Minimum required reading before class
 
-*
+* [Software Carpentry, The Unix Shell: Finding things](https://swcarpentry.github.io/shell-novice/07-find.html)
+
+* [Regular expressions in grep](https://linuxize.com/post/regular-expressions-in-grep/)
+
+* [Introduction to Awk, 2nd ed](https://duke.summon.serialssolutions.com/?s.fvf%5B%5D=ContentType%2CBook+%2F+eBook%2Cf&s.fvf%5B%5D=IsFullText%2Ctrue%2Cf&s.q=The+Awk+programming+language#!/search?ho=t&include.ft.matches=f&fvf=ContentType,Book%20%2F%20eBook,f%7CIsFullText,true,f&l=en&q=The%20Awk%20programming%20language%20aho%20Alfred%202023)
+
+
 
 #### Having completed the minimum required reading, you should understand:
 *
