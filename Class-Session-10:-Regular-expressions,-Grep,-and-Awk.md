@@ -17,7 +17,7 @@
 
 * [Software Carpentry, The Unix Shell: Finding things (Chapter 07)](https://swcarpentry.github.io/shell-novice/07-find.html)
 
-* [CLI text processing with GNU grep and ripgrep: Chap 4, BRE/ERE Regular Sxpressions](https://learnbyexample.github.io/learn_gnugrep_ripgrep/breere-regular-expressions.html)
+* [CLI text processing with GNU grep and ripgrep: Chap 4, BRE/ERE Regular Expressions](https://learnbyexample.github.io/learn_gnugrep_ripgrep/breere-regular-expressions.html)
 
    * Chapters 2 and 3 of the above also provide a little review and expansion of concepts covered in Class 09
 
@@ -28,9 +28,7 @@
 #### Having completed the minimum required reading, you should understand:
 
 * What a regular expression is.
-
 * How to use regular expression in grep to search files and filesystem for matching patterns
-
 * How to use Awk and regular expression to carry out basic manipulations of tabular data in the Unix environment.
 
 #### Additional readings and viewing (helpful for the problem set):
