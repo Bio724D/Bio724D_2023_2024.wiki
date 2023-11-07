@@ -17,7 +17,9 @@
 
 * [Software Carpentry, The Unix Shell: Finding things (Chapter 07)](https://swcarpentry.github.io/shell-novice/07-find.html)
 
-* [Regular expressions in grep](https://linuxize.com/post/regular-expressions-in-grep/)
+* [CLI text processing with GNU grep and ripgrep: Chap 4, BRE/ERE Regular Sxpressions](https://learnbyexample.github.io/learn_gnugrep_ripgrep/breere-regular-expressions.html)
+
+   * Chapters 2 and 3 of the above also provide a little review and expansion of concepts covered in Class 09
 
 * [Introduction to Awk, 2nd ed, Chapter 1](https://duke.summon.serialssolutions.com/?s.fvf%5B%5D=ContentType%2CBook+%2F+eBook%2Cf&s.fvf%5B%5D=IsFullText%2Ctrue%2Cf&s.q=The+Awk+programming+language#!/search?ho=t&include.ft.matches=f&fvf=ContentType,Book%20%2F%20eBook,f%7CIsFullText,true,f&l=en&q=The%20Awk%20programming%20language%20aho%20Alfred%202023)
 
