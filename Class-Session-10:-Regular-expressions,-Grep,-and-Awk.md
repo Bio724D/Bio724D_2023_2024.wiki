@@ -28,7 +28,7 @@
 
 #### Additional readings and viewing (helpful for the problem set):
 
-*
+* [Website that provides a visual regex editor](https://www.debuggex.com/#cheatsheet)
 
 ## Problem Set
 
