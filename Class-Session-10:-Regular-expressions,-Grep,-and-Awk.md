@@ -9,7 +9,10 @@
 ## Slides and Notes
 
 
-## Data
+## RTFM
+
+* [GNU Grep manual](https://www.gnu.org/software/grep/manual/grep.html)
+* [GNU Awk manual](https://www.gnu.org/software/gawk/manual/gawk.html)
 
 ## Readings
 
