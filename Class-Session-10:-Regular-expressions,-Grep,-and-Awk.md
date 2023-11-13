@@ -8,6 +8,8 @@
 
 ## Slides and Notes
 
+* [Regular expressions, grep, and awk](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/10_regex_grep_awk.pdf)
+
 
 ## Example data
 
