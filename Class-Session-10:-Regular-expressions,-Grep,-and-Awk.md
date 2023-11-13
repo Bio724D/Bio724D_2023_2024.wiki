@@ -49,3 +49,4 @@
 
 * [Problem Set 10](https://bio724d.github.io/Bio724D_2023_2024/problem_set_10.html), due 19 November 2023
    * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/templates/ProblemSet_template.qmd).
+   * We encourage you to use the readings and [Paul's Awk notes](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/tutorials/awk/awk.md) for reference as you tackle these problems.
