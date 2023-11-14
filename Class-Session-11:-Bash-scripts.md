@@ -1,0 +1,38 @@
+
+## Learning goals:
+
+* Learn how to use Bash scripts to do reproducible command line computing 
+* Learn basic flow control in Bash
+* Learn how to write your own commands in Unix
+
+
+## Slides and Notes
+
+
+
+
+## Example data
+
+
+## Readings
+
+#### Minimum required reading before class
+
+* [Software Carpentry, The Unix Shell: Loops (Chapter 05) and Shell Scripts (Chapter 06)](https://swcarpentry.github.io/shell-novice/05-loop.html)
+
+* [Paul's note on Bash scripts](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-bash/bash_scripts.md)
+
+
+#### Having completed the minimum required reading, you should understand:
+
+* How to write a for-loop in bash to iterate over items like files
+* Construct and run a basic bash script that takes arguments and that defines variables
+
+#### Additional readings and viewing (helpful for the problem set):
+
+* Computing Skills for Biologists, 1.7-1.10
+
+## Problem Set
+
+* No problem set, work on [Final Projects]()
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/templates/ProblemSet_template.qmd).
