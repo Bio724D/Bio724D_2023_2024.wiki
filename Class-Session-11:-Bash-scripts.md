@@ -34,5 +34,5 @@
 
 ## Problem Set
 
-* No problem set, work on [Final Projects]()
+* No problem set, work on [Final Projects](https://bio724d.github.io/Bio724D_2023_2024/Final_Project.html)
    * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/templates/ProblemSet_template.qmd).
