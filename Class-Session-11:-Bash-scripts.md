@@ -8,6 +8,7 @@
 
 ## Slides and Notes
 
+* [Greg's slides](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/11_script_UX.pdf)
 * [Paul's slides](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/slides-bash-scripting.pdf)
 
 ## Readings
