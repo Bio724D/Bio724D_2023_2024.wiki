@@ -8,11 +8,7 @@
 
 ## Slides and Notes
 
-
-
-
-## Example data
-
+* [Paul's slides](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/slides-bash-scripting.pdf)
 
 ## Readings
 
