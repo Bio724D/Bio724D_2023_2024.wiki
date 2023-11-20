@@ -11,6 +11,8 @@
 * [Greg's slides](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/11_script_UX.pdf)
 * [Paul's slides](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/slides-bash-scripting.pdf)
 
+   * See also [Setting the `PATH` in bash](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-bash/setting-the-path.md)
+
 ## Readings
 
 #### Minimum required reading before class
