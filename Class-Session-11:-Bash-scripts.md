@@ -16,7 +16,7 @@
 
 * [Software Carpentry, The Unix Shell: Loops (Chapter 05) and Shell Scripts (Chapter 06)](https://swcarpentry.github.io/shell-novice/05-loop.html)
 
-* [Paul's note on Bash scripts](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-bash/bash_scripts.md)
+* [Paul's notes on Bash scripts](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-bash/bash_scripts.md)
 
 
 #### Having completed the minimum required reading, you should understand:
@@ -24,9 +24,10 @@
 * How to write a for-loop in bash to iterate over items like files
 * Construct and run a basic bash script that takes arguments and that defines variables
 
-#### Additional readings and viewing (helpful for the problem set):
+#### Additional readings:
 
 * Computing Skills for Biologists, 1.7-1.10
+* [Paul's broader notes on bash scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-bash/overview.md)
 
 ## Problem Set
 
