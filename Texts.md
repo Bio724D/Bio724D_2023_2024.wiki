@@ -9,6 +9,8 @@ Reading assignments will also draw heavily on the following texts:
 
 * Wickham, H., M. Çetinkaya-Rundel, G. Grolemund. 2023. R for Data Science (2e). https://r4ds.hadley.nz/
 
+* Downey, A. 2015. Think Python (2e). https://greenteapress.com/wp/think-python-2e/
+
 
 
 Additional readings will include articles from the primary literature as well as web-based materials devoted to specific topics.
