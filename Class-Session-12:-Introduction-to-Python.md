@@ -20,7 +20,7 @@
 
 * [chesterdog.jpg](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/chesterdog.jpg) -- a good boy.
 
-* [yeast_colonies.jpg](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/yeast_colonies.fsa) -- scanned images of yeast colonies.
+* [yeast_colonies.jpg](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/yeast_colonies.jpg) -- scanned images of yeast colonies.
 
 
 ## Readings
