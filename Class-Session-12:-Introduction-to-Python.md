@@ -32,4 +32,4 @@
 ## Problem Set
 
 * [Problem Set 12](https://bio724d.github.io/Bio724D_2023_2024/problem_set_12.html), due 22 Jan 2024
-  * Submit you Jupyter notebook (`.ipynb`)
+  * Submit your Jupyter notebook on Sakai (`.ipynb`)
