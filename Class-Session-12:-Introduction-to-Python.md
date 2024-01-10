@@ -6,7 +6,8 @@
 
 ## Slides and other materials
 
-* [Slides: Introduction to Python](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/12_PythonIntro.pdf)
+* [Slides: Introduction to Python](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/12_intro_python.pdf)
+* [Class 12 snippets notebook](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/Snippets_12.ipynb)
 * Example Python notebooks
   * [File parsing in Python](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/parsing_files_example.ipynb)
   * [Working with image data in Python](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/image_analysis_example.ipynb)
