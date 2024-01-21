@@ -1,8 +1,9 @@
 ## Learning goals
 
-* Understand what R factors are and why they're useful
-* Learn how to restructure data using pivoting
-* Learn about data structures appropriate for working with dates and times
+* Overview of Python
+* Understand key differences between Python and R
+* Make sure you have a working Python environment, including Jupyter lab
+* Understand how to execute Python code in Jupyter notebooks
 
 ## Slides and other materials
 
