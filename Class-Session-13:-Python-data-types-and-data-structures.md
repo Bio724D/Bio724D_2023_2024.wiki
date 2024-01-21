@@ -8,8 +8,8 @@
 
 ## Slides and other materials
 
-* [Slides: Introduction to Python](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/12_intro_python.pdf)
-* [Class 13 notebook](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/Snippets_12.ipynb)
+* [Slides: Python data types and structures](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/13_python_types_structures.pdf)
+* [Class 13 notebook](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/python-basic-types-and-structures.ipynb)
 * Example Python notebooks
   * [Boolean network model of Orlando et al. 2008](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/boolean_networks_example.ipynb) -- based on a paper from Steve Haase's lab. Review this notebook before our Thursday data lunch in which Steve Haase will present.
 
