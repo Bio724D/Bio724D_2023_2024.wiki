@@ -20,7 +20,7 @@
 
 ## Readings
 
-* Computing Skills for Biologists, Chap 3
+* Computing Skills for Biologists, Chap 4
 
 
 
