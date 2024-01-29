@@ -17,14 +17,14 @@
   * [Pandas](https://pandas.pydata.org/)
 
 * Data
-  * [yeast_colonies.jpg]
-  * [example-easy-plate.jpg]
-  * [example-mixed-plate.jpg]
+  * [yeast_colonies.jpg](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/yeast_colonies.jpg)
+  * [example-easy-plate.jpg](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/example-easy-plate.jpg)
+  * [example-mixed-plate.jpg](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/example-mixed-plate.jpg)
 
 
 ## Readings
 
-* Computing Skills for Biologists, Chap 4
+* Downey, Think Python 2e, [Chap 3: Functions](https://greenteapress.com/thinkpython2/html/thinkpython2004.html), [Chap 6: Fruitful functions](https://greenteapress.com/thinkpython2/html/thinkpython2007.html), [Chap 7: Iteration](https://greenteapress.com/thinkpython2/html/thinkpython2008.html)
 
 
 
