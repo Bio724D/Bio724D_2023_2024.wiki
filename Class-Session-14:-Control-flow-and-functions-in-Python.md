@@ -24,7 +24,10 @@
 
 ## Readings
 
-* Downey, Think Python 2e, [Chap 3: Functions](https://greenteapress.com/thinkpython2/html/thinkpython2004.html), [Chap 6: Fruitful functions](https://greenteapress.com/thinkpython2/html/thinkpython2007.html), [Chap 7: Iteration](https://greenteapress.com/thinkpython2/html/thinkpython2008.html)
+* Downey, Think Python 2e 
+  * [Chap 3: Functions](https://greenteapress.com/thinkpython2/html/thinkpython2004.html)
+  * [Chap 6: Fruitful functions](https://greenteapress.com/thinkpython2/html/thinkpython2007.html)
+  * [Chap 7: Iteration](https://greenteapress.com/thinkpython2/html/thinkpython2008.html)
 
 
 
