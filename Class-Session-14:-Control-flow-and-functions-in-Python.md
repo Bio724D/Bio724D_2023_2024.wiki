@@ -1,14 +1,12 @@
 ## Learning goals
 
-* Know the standard built-in data types in Python
-* Become familiar with lists, tuples, dictionaries and sets
-* Understanding standard indexing in Python
-* Understand dictionary lookup in Python
-* Learn about some of the common methods associated with the basic data structures and types
+* Learn the standard control flow mechanisms available in Python
+* Learn the syntax for writing functions in Python
+* Explore a strategy for implementing a relatively complex analysis pipeline in Python by breaking a problem up into sub-functions
 
 ## Slides and other materials
 
-* [Slides: Python data types and structures](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/13_datatypes_python.pdf)
+* [Slides: Python control flow and functions](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/14_controlflow_functions_python.pdf)
 * [Class 14 notebook](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/Control-flow-functions.ipynb)
 
 
