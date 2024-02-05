@@ -1,8 +1,7 @@
 ## Learning goals
 
-* Learn the basics of Numpy and Matplotlib
-* Learn the syntax for writing functions in Python
-* Explore a strategy for implementing a relatively complex analysis pipeline in Python by breaking a problem up into sub-functions
+* Learn the basics of array creation and manipulation in Numpy 
+* Learn the basic of plot creation Matplotlib
 
 ## Slides and other materials
 
@@ -18,10 +17,9 @@
 
 ## Readings
 
-* Downey, Think Python 2e 
-  * [Chap 3: Functions](https://greenteapress.com/thinkpython2/html/thinkpython2004.html)
-  * [Chap 6: Fruitful functions](https://greenteapress.com/thinkpython2/html/thinkpython2007.html)
-  * [Chap 7: Iteration](https://greenteapress.com/thinkpython2/html/thinkpython2008.html)
+* [Numpy: The absolute basics for beginners](https://numpy.org/doc/stable/user/absolute_beginners.html)
+* [Matplotlib: Quickstart guide](https://matplotlib.org/stable/users/explain/quick_start.html#quick-start)
+
 
 
 
