@@ -44,3 +44,4 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 * [[Class Session 12: Introduction to Python]]
 * [[Class Session 13: Python data types and data structures]]
 * [[Class Session 14: Control flow and functions in Python]]
+* [[Class Session 15: Numpy and Matplotlib]]
