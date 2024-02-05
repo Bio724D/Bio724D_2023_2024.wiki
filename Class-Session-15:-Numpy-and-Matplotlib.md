@@ -5,8 +5,8 @@
 
 ## Slides and other materials
 
-* [Slides: Python control flow and functions](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/14_controlflow_functions_python.pdf)
-* [Class 14 notebook](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/Control-flow-functions.ipynb)
+* [Numpy and Matplotlib overview notebook](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/14_controlflow_functions_python.pdf)
+* [Numpy and Matplotlib live coding template](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/numypy-matplotlib-code.ipynb)
 
 
 ## Data and packages used in notebook
