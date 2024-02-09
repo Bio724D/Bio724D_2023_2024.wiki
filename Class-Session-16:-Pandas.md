@@ -1,0 +1,26 @@
+## Learning goals
+
+* Learn the basics of DataFrame manipulation in Pandas 
+* Learn the basic of plot creation Matplotlib
+
+## Slides and other materials
+
+
+
+
+## Data and packages used in notebook
+
+* Packages
+
+
+## Readings
+
+* [Pandas: Getting started tutorials](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html)
+
+
+
+
+## Problem Set
+
+* [Problem Set 16](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/docs/problem_set_16.ipynb), due 18 Feb 2024
+  * Submit your Jupyter notebook on Sakai (`.ipynb`)
