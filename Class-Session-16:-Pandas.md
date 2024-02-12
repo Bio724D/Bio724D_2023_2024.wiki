@@ -4,6 +4,8 @@
 
 ## Slides and other materials
 
+ * [Pandas Live Coding Notebook](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/intro-pandas.ipynb)
+
 
 
 
