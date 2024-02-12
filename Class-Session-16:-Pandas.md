@@ -1,7 +1,6 @@
 ## Learning goals
 
 * Learn the basics of DataFrame manipulation in Pandas 
-* Learn the basic of plot creation Matplotlib
 
 ## Slides and other materials
 
