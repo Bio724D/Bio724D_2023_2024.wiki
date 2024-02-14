@@ -6,6 +6,10 @@
 
  * [Pandas Live Coding Notebook](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/intro-pandas.ipynb)
 
+ * Data used in notebook
+   
+   * [CoV2-genes.tsv](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/CoV2-genes.tsv)
+
 
 
 ## Readings
