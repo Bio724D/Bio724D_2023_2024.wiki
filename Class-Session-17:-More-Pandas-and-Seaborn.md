@@ -17,7 +17,7 @@
 
  * Data used in notebook
    
-   * [CoV2-genes.tsv](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/CoV2-genes.tsv)
+   * [penguins.csv](https://raw.githubusercontent.com/mwaskom/seaborn-data/master/penguins.csv)
 
 
 
