@@ -13,11 +13,15 @@
 
 ## Slides and other materials
 
+ * Packages to install:
+   * Seaborn 
+
  * [Pandas Part 2, Live Coding Notebook](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/more-pandas.ipynb)
 
  * Data used in notebook
    
-   * [penguins.csv](https://raw.githubusercontent.com/mwaskom/seaborn-data/master/penguins.csv)
+   * [spellman-combined.txt](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/spellman-combined.txt) -- tab-delimited file
+   * [yeast-ORF-info.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/yeast-ORF-info.csv) 
 
 
 
