@@ -46,3 +46,4 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 * [[Class Session 14: Control flow and functions in Python]]
 * [[Class Session 15: Numpy and Matplotlib]]
 * [[Class Session 16: Pandas]]
+* [[Class Session 17: More Pandas and Seaborn]]
