@@ -21,7 +21,8 @@
  * Data used in notebook
    
    * [spellman-combined.txt](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/spellman-combined.txt) -- tab-delimited file
-   * [yeast-ORF-info.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/yeast-ORF-info.csv) 
+   * [SGD_features.tsv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/SGD_features.tsv)
+   * [go_slim_mapping.tab](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/go_slim_mapping.tab)
 
 
 
