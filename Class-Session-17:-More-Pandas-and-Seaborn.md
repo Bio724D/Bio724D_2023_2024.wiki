@@ -1,0 +1,39 @@
+## Learning goals
+
+* Learn about the following data manipulation tasks in Pandas:
+
+  * Pivoting, reshaping
+  * Merging, concatenating
+  * Creating complex queries
+  * Grouping and aggregating
+  * Applying functions by column and by element
+
+* Learn basics of the Seaborn plotting package
+
+
+## Slides and other materials
+
+ * [Pandas Part 2, Live Coding Notebook](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/more-pandas.ipynb)
+
+ * Data used in notebook
+   
+   * [CoV2-genes.tsv](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/CoV2-genes.tsv)
+
+
+
+## Readings
+
+* Pandas User Guide
+  * [Merge, Join, Concatenate, and Compare](https://pandas.pydata.org/pandas-docs/stable/user_guide/merging.html)
+  * [Reshaping and Pivoting](https://pandas.pydata.org/pandas-docs/stable/user_guide/reshaping.html)
+  * [Groupby: Split-apply-combine](https://pandas.pydata.org/pandas-docs/stable/user_guide/groupby.html)
+
+* [An introduction to Seaborn](https://seaborn.pydata.org/tutorial/introduction.html)
+
+
+
+
+## Problem Set
+
+* [Problem Set 16](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/docs/problem_set_16.ipynb), due 18 Feb 2024
+  * Submit your Jupyter notebook on Sakai (`.ipynb`)
