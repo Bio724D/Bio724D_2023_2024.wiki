@@ -17,7 +17,11 @@
  * Packages to install:
    * Seaborn 
 
- * [Pandas Part 2, Live Coding Notebook](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/pandas_part2_clean.ipynb)
+ * [Pandas Part 2, Live Coding Template](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/pandas_part2_clean.ipynb)
+
+   *  * [Pandas Part 2, Complete Notebook](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/pandas_part2_filled.ipynb)
+
+
 
  * Data used in notebook
    
