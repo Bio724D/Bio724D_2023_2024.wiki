@@ -21,14 +21,11 @@
 
 ## Slides and other materials
 
- * [Slides: Introduction to SQL]
-(https://github.com/Bio724D/Bio724D_2023_2024/blob/main/slides/18_SQL_1.pdf)
+ * [Slides: Introduction to SQL](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/slides/18_SQL_1.pdf)
 
- * [Software to install: DuckDB and JupySQL] 
-(https://github.com/Bio724D/Bio724D_2023_2024/blob/main/sql_notebooks/SQL_install.ipynb)
+ * [Software to install: DuckDB and JupySQL](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/sql_notebooks/SQL_install.ipynb)
 
- * [Jupyter notebook for class]
-(https://github.com/Bio724D/Bio724D_2023_2024/blob/main/sql_notebooks/SQL_part1.ipynb)
+ * [Jupyter notebook for class](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/sql_notebooks/SQL_part1.ipynb)
 
  * Data used in notebook
    
@@ -42,7 +39,7 @@
 
 ## Readings and videos
 
-* Computing Skills for Biologists: 10.1 through 10.7.2 (Views). 
+* Computing Skills for Biologists: read sections 10.1 through 10.7.2. 
 
 * [We Learn SQL: watch videos 1 through 8 (each 3-5 min)](https://www.youtube.com/playlist?list=PLVaK3MTZWeZCW__qXkqlV0FesBi9lCPiF).
 
