@@ -1,45 +1,52 @@
 ## Learning goals
 
-* Learn about the following data manipulation tasks in SQL:
+* Learn what distinguishes SQL as a programming language:
 
-  * Data cleaning
-  * Pivoting, reshaping
-  * Creating complex queries
-  * Grouping and aggregating
-  * Merging
+  * The problems it is designed to solve 
+  * What kinds of tasks it can carry out
+  * It's strengths relative to GPLs
 
+* Learn the basics of relational databases
 
-* Learn basics of the Seaborn plotting package
+  * How data is stored
+  * The role of the primary key
+  * The importance of relations
 
+* Learn how to query relational databases
+
+  * Basic SELECT statements
+  * Clauses to filter, order, and group data
+  * Joins and nested queries
+  * Aliases
 
 ## Slides and other materials
 
- * Packages to install:
-   * Seaborn 
+ * [Slides: Introduction to SQL]
+(https://github.com/Bio724D/Bio724D_2023_2024/blob/main/slides/18_SQL_1.pdf)
 
- * [Pandas Part 2, Live Coding Notebook](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/pandas_part2_clean.ipynb)
+ * [Software to install: DuckDB and JupySQL] 
+(https://github.com/Bio724D/Bio724D_2023_2024/blob/main/sql_notebooks/SQL_install.ipynb)
+
+ * [Jupyter notebook for class]
+(https://github.com/Bio724D/Bio724D_2023_2024/blob/main/sql_notebooks/SQL_part1.ipynb)
 
  * Data used in notebook
    
-   * [spellman-combined.txt](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/spellman-combined.txt) -- tab-delimited file
-   * [SGD_features.tsv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/SGD_features.tsv)
-   * [go_slim_mapping.tab](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/go_slim_mapping.tab)
+   * [s_observations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/s_observations.csv)
+   * [s_orders.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/s_orders.csv)
+   * [s_families.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/s_families.csv)
+   * [s_genera.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/s_genera.csv)
+   * [s_species.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/s_species.csv)
+   * [s_locations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/s_locations.csv)
+   * [s_trips.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/s_trips.csv)
 
+## Readings and videos
 
+* Computing Skills for Biologists: 10.1 through 10.7.2 (Views). 
 
-## Readings
-
-* Pandas User Guide
-  * [Merge, Join, Concatenate, and Compare](https://pandas.pydata.org/pandas-docs/stable/user_guide/merging.html)
-  * [Reshaping and Pivoting](https://pandas.pydata.org/pandas-docs/stable/user_guide/reshaping.html)
-  * [Groupby: Split-apply-combine](https://pandas.pydata.org/pandas-docs/stable/user_guide/groupby.html)
-
-* [An introduction to Seaborn](https://seaborn.pydata.org/tutorial/introduction.html)
-
-
-
+* [We Learn SQL: watch videos 1 through 8 (each 3-5 min)](https://www.youtube.com/playlist?list=PLVaK3MTZWeZCW__qXkqlV0FesBi9lCPiF).
 
 ## Problem Set
 
-* [Problem Set 18](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/docs/problem_set_18.ipynb), due 25 Feb 2024
+* [Problem Set 19](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/docs/problem_set_19.ipynb), due 03 Mar 2024
   * Submit your Jupyter notebook on Sakai (`.ipynb`)
