@@ -21,11 +21,11 @@
 
 ## Slides and other materials
 
- * [Slides: Introduction to SQL](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/slides/18_SQL_1.pdf) TBD
+ * [Slides: Introduction to SQL](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/slides/19_SQL_1.pdf) TBD
 
  * [Software to install: DuckDB and JupySQL](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/SQL_install.ipynb)
 
- * [Jupyter notebook for class](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/sql_notebooks/SQL_part1.ipynb) TBD
+ * [Jupyter notebook for class](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/sql_notebooks/SQL_1_class.ipynb) TBD
 
  * Data used in notebook
    
