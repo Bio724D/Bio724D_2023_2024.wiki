@@ -21,7 +21,7 @@
 
 ## Slides and other materials
 
- * [Slides: Introduction to SQL](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/slides/19_SQL_1.pdf)
+ * [Slides: Introduction to SQL](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/slides/19_sql_1.pdf)
 
  * [Software to install: DuckDB and JupySQL](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/SQL_install.ipynb)
 
