@@ -25,7 +25,7 @@
 
  * [Software to install: DuckDB and JupySQL](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/SQL_install.ipynb)
 
- * [Jupyter notebook for class](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/sql_notebooks/SQL_1_class.ipynb)
+ * [Jupyter notebook for class](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/SQL_1_class.ipynb)
 
  * Data used in notebook
    
