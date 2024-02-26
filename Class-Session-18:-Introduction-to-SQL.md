@@ -41,7 +41,7 @@
 
 * Computing Skills for Biologists: read sections 10.1 through 10.7.2. 
 
-* [We Learn SQL: watch videos 1 through 8 (each 3-5 min)](https://www.youtube.com/playlist?list=PLVaK3MTZWeZCW__qXkqlV0FesBi9lCPiF).
+* [We Learn SQL: watch videos 1 through 8 (each 3-5 min)](https://youtube.com/playlist?list=PLVaK3MTZWeZCW__qXkqlV0FesBi9lCPiF&si=YilMZPei5iX5MXaU).
 
 ## Problem Set
 
