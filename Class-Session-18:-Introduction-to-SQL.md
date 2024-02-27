@@ -27,6 +27,8 @@
 
  * [Jupyter notebook for class](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/SQL_1_class.ipynb)
 
+ * [Jupyter notebook with notes and examples](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/SQL_1_full.ipynb)
+
  * Data used in notebook
    
    * [s_observations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/s_observations.csv)
