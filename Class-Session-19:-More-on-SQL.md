@@ -31,6 +31,7 @@
    
    * [t_families.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/t_families.csv)
    * [t_locations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/t_locations.csv)
+   * [s_trips_2.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/s_trips_2.csv)
 
 ## Readings and videos
 
