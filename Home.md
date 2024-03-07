@@ -52,3 +52,5 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 
 ##### Final Project
 * [[Spring 2024: Final Project Description]]
+   * Mar 31 -- One page document on parts 1-3 due
+   * Apr 22 -- Full project document due
