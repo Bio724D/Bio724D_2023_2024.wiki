@@ -15,7 +15,7 @@
 
 ## Slides and other materials
 
- * [Slides: More on SQL](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/slides/21_dataviz.pdf)
+ * [Slides: More on SQL](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/slides/20_dataviz.pdf)
 
 
 ## Readings and videos
@@ -25,5 +25,5 @@
 
 ## Problem Set
 
-* [Problem Set 21](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/docs/problem_set_21.ipynb), due 24 Mar 2024
+* [Problem Set 20](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/docs/problem_set_20.ipynb), due 24 Mar 2024
   * Submit your Jupyter notebook on Sakai (`.ipynb`)
