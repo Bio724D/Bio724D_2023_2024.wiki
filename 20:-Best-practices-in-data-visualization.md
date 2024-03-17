@@ -15,7 +15,7 @@
 
 ## Slides and other materials
 
- * [Slides: More on SQL](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/slides/20_dataviz.pdf)
+ * [Slides: Best Practices in Data Visualization](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/slides/20_dataviz.pdf)
 
 
 ## Readings and videos
