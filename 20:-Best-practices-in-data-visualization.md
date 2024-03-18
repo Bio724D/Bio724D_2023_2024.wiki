@@ -20,7 +20,7 @@
 
 ## Data set
 
- * [Urchin thermal stress response}(https://github.com/Bio724D/Bio724D_2023_2024/blob/main/data/RNAseq_results.txt)
+ * [Urchin thermal stress response](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/data/RNAseq_results.txt)
 
 
 ## Problem Set
