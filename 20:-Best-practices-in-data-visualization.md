@@ -18,9 +18,9 @@
  * [Slides: Best Practices in Data Visualization](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/slides/20_dataviz.pdf)
 
 
-## Readings and videos
+## Data set
 
-* None for now!
+ * [Urchin thermal stress response}(https://github.com/Bio724D/Bio724D_2023_2024/blob/main/data/RNAseq_results.txt)
 
 
 ## Problem Set
