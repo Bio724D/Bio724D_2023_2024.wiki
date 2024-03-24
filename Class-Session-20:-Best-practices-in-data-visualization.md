@@ -15,7 +15,7 @@
 
 ## Slides and other materials
 
- * [Slides: Best Practices in Data Visualization](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/slides/20_dataviz.pdf)
+ * [Slides: Best Practices in Data Visualization](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/slides/21_dataviz.pdf)
 
 
 ## Data set
