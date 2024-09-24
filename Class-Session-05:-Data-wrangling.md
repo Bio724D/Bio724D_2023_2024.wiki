@@ -22,5 +22,5 @@
 
 ## Problem Set
 
-* [Problem Set 05](https://bio724d.github.io/Bio724D_2024_2025/problem_set_05.html), due 30 September 2024
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 05](https://bio724d.github.io/Bio724D_2023_2024/problem_set_05.html)
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/templates/ProblemSet_template.qmd).
